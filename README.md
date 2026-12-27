@@ -1,6 +1,4 @@
-<a href="https://www.souleymanesall.dev/"><img src="./assets/accueil.png" width="100%" alt="Souleymane Sall, Data Scientist"></a>
-
-Je construis les outils qui aident les équipes métier à **décider**.
+<a href="https://www.souleymanesall.dev/"><img src="./assets/accueil.png" width="100%" alt="Souleymane Sall, Data Scientist. Je construis les outils qui aident les équipes métier à décider."></a>
 
 **[Voir mon portfolio](https://www.souleymanesall.dev/)** &nbsp; [CV](https://www.souleymanesall.dev/CV_Souleymane_SALL_.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/souleymanes-sall) &nbsp; [E-mail](mailto:sallsouleymane2207@gmail.com)
 
